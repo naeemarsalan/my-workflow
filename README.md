@@ -16,6 +16,8 @@ It is plain shell, git and tmux. The agent is a command you choose (`AGENT_CMD` 
 | 6. Integrate | Merge stream branches, publish from one place | [`docs/03-integrate-and-publish.md`](docs/03-integrate-and-publish.md) |
 | 7. Stop | Park every stream at the end of its loop | `scripts/park.sh --all` |
 
+Steps 3, 5 and 6 can also be run as Claude Code workflows (`plan-to-streams`, `tick`, `review-stream`): see [`docs/04-workflows.md`](docs/04-workflows.md). The streams themselves stay with the shell runner.
+
 Read [`RETROSPECTIVE.md`](RETROSPECTIVE.md) first. Every rule in this template is there because its absence cost time on a real run.
 
 ## How it works in one minute
@@ -53,6 +55,7 @@ inbox/  status/          requests to a stream; a stream's report
 proposals/  decided/     a stream's proposal; what was decided, with the reason
 scripts/                 launch, run-stream, asks, note, overview, park, premerge, new-stream
 docs/                    plan template, orchestrator guide, integration guide
+.claude/workflows/       Claude Code workflow scripts for the bounded steps
 ```
 
 ## What this template does not do

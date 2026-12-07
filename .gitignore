@@ -1,0 +1,7 @@
+workflow.env
+.locks/
+logs/
+bin/
+STOP
+core.*
+*.needs-design
